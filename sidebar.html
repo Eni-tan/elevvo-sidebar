@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elevvo Side-Bar</title>
+    <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+    <!-- 
+        Top navbar container - holds toggle button and logo on the same row
+        Fixed at the top with 80px height
+    -->
+    <div class="top-navbar">
+        <!-- Mobile menu toggle button -->
+        <button class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle sidebar menu" aria-controls="sidebar-menu">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+
+        <!-- Logo section that displays on mobile navbar -->
+        <div class="navbar-logo">
+            <img class="navbar-logo-img" src="asset/elevvo-logo.svg" alt="Elevvo Logo">
+        </div>
+    </div>
+
+    <!-- 
+        Main sidebar navigation container
+        Uses semantic <nav> for better accessibility
+        Contains menu items
+    -->
+    <nav class="sidebar" id="sidebar-menu" role="navigation" aria-label="Main navigation">
+        
+        <!-- Logo section with styling for brand identity (desktop only) -->
+        <div class="sidebar-header">
+            <img class="sidebar-logo" src="asset/elevvo-logo.svg" alt="Elevvo Logo">
+        </div>
+
+        <!-- 
+            Navigation menu list
+            Each item includes icon and text label
+            Semantic structure with proper link elements
+        -->
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <img class="nav-icon" src="asset/home.png" alt="">
+                    <span class="nav-label">Home</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <img class="nav-icon" src="asset/dashboard.png" alt="">
+                    <span class="nav-label">Dashboard</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <img class="nav-icon" src="asset/profile.png" alt="">
+                    <span class="nav-label">Profile</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <img class="nav-icon" src="asset/settings-sliders.png" alt="">
+                    <span class="nav-label">Settings</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link">
+                    <img class="nav-icon" src="asset/user-pen.png" alt="">
+                    <span class="nav-label">UserPen</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Overlay for mobile menu - Closes sidebar when clicked -->
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <script src="sideBar.js"></script>   
+</body>
+</html>
